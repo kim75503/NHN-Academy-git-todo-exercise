@@ -1,5 +1,15 @@
 # 추가 구현 2 - CSV 파일 기반의 TodoRepository 및 Parser 구현
 
+## 0. 실습 가이드
+
+본 실습은 기존 메모리 기반 저장소의 한계를 극복하기 위해 **파일 시스템을 이용한 데이터 영속화(Persistence)**를 구현하는 과정입니다. 아래 순서에 따라 구현을 진행하세요.
+
+1. `Parser<T>` 인터페이스 정의 (`com.nhnacademy.todo.parser`)
+2. `CsvTodoParser` 구현 및 테스트 (`com.nhnacademy.todo.parser.impl`)
+3. `CsvTodoRepository` 구현 및 테스트 (`com.nhnacademy.todo.repository.impl`)
+
+---
+
 ## 1. Parser 인터페이스 및 CsvTodoParser 구현 요구사항
 
 CSV 파일의 데이터를 객체로 변환하는 범용적인 구조를 위해 `Parser` 인터페이스를 정의하고, 이를 구현한 `CsvTodoParser`를 작성합니다.

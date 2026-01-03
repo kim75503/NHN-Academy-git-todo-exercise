@@ -108,7 +108,16 @@ public interface TodoService {
 ## 5. 실습 성공 체크리스트 (Self-Check)
 * 실습 진행 상황을 스스로 체크할 수 있는 목록입니다. 자세한 내용은 [checklist.md](.github/ISSUE_TEMPLATE/checklist.md) 를 참고하세요.
 
-## 6. 학습 도움말
+## 6. 추가 구현 과제 (Optional)
+
+기본 기능을 모두 구현했다면, 아래 추가 과제에 도전해보세요.
+
+* **[추가 구현 1] Maven 실행 가능한 JAR 생성**: [자세히 보기](docs/add1.md)
+    * `maven-shade-plugin`을 사용하여 의존성이 포함된 단일 JAR 파일을 만드는 방법을 익힙니다.
+* **[추가 구현 2] CSV 파일 저장소 구현**: [자세히 보기](docs/add2.md)
+    * 메모리에만 저장되던 데이터를 CSV 파일로 저장하고 불러오는 기능을 구현하여 영속성을 확보합니다.
+
+## 7. 학습 도움말
 
 * **Stream API**: 저장소에서 제목이나 날짜로 검색할 때 `filter()`를 사용하면 코드가 아주 간결해집니다.
 * **Optional**: 데이터가 있을 수도 있고 없을 수도 있는 경우(예: ID로 찾기)에 `null` 대신 사용하세요.
