@@ -2,9 +2,11 @@ package com.nhnacademy.todo;
 
 import com.nhnacademy.todo.model.Todo;
 import com.nhnacademy.todo.model.TodoStatus;
-import com.nhnacademy.todo.repository.impl.MemoryTodoRepository;
+import com.nhnacademy.todo.repository.impl.MapTodoRepository;
 import com.nhnacademy.todo.service.TodoService;
 import com.nhnacademy.todo.service.impl.DefaultTodoService;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
@@ -12,12 +14,18 @@ import java.util.List;
 import java.util.Scanner;
 
 public class App {
+    // TODO#0: SLF4J Logger를 선언하세요.
+    // private static final Logger log = LoggerFactory.getLogger(App.class);
+    private static final Logger log = null;
+
     private static TodoService todoService;
     private static Scanner scanner;
 
     public static void main(String[] args) {
-        todoService = new DefaultTodoService(new MemoryTodoRepository());
+        todoService = new DefaultTodoService(new MapTodoRepository());
         scanner = new Scanner(System.in);
+
+        log.info("Starting Todo Management System...");
 
         while (true) {
             displayMenu();
@@ -25,6 +33,7 @@ public class App {
             try {
                 processMenuChoice(choice);
             } catch (Exception e) {
+                log.error("An error occurred: {}", e.getMessage(), e);
                 System.out.println("오류가 발생했습니다: " + e.getMessage());
             }
         }
@@ -49,6 +58,7 @@ public class App {
             case "4" -> deleteTodo();
             case "5" -> searchTodo();
             case "0" -> {
+                log.info("Exiting Todo Management System. Goodbye!");
                 System.out.println("프로그램을 종료합니다.");
                 System.exit(0);
             }

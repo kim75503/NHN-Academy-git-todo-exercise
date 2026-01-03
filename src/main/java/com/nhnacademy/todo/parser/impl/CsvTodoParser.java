@@ -16,48 +16,20 @@ public class CsvTodoParser implements Parser<Todo> {
 
     @Override
     public List<Todo> parse(String filePath) {
-        List<Todo> todoList = new ArrayList<>();
-        try (BufferedReader br = new BufferedReader(new FileReader(filePath))) {
-            String line;
-            while ((line = br.readLine()) != null) {
-                Todo todo = parseLine(line);
-                if (todo != null) {
-                    todoList.add(todo);
-                }
-            }
-        } catch (IOException e) {
-            throw new RuntimeException("CSV 파일을 읽는 중 오류가 발생했습니다: " + filePath, e);
-        }
-        return todoList;
+        // TODO#12-1: CSV 파일을 읽어 Todo 리스트를 반환합니다.
+        // BufferedReader를 사용합니다.
+        // 각 줄을 parseLine 메서드를 통해 Todo 객체로 변환합니다.
+        return null;
     }
 
     private Todo parseLine(String line) {
-        // CSV 파싱 (따옴표 내 쉼표 무시)
-        String[] parts = line.split(",(?=(?:[^\"]*\"[^\"]*\")*[^\"]*$)");
-        if (parts.length < 4) {
-            return null;
-        }
-
-        try {
-            long id = Long.parseLong(parts[0].trim());
-            String title = parts[1].trim();
-            // 따옴표 제거 (예: "우유, 계란, 사과 구매" -> 우유, 계란, 사과 구매)
-            if (title.startsWith("\"") && title.endsWith("\"")) {
-                title = title.substring(1, title.length() - 1);
-            }
-            
-            TodoStatus status = TodoStatus.fromString(parts[2].trim());
-            LocalDate dueDate = LocalDate.parse(parts[3].trim(), DateTimeFormatter.ISO_LOCAL_DATE);
-            String description = parts.length > 4 ? parts[4].trim() : null;
-            if (description != null && description.startsWith("\"") && description.endsWith("\"")) {
-                description = description.substring(1, description.length() - 1);
-            }
-
-            Todo todo = new Todo(id, title, description, dueDate);
-            todo.updateTodoStatus(status);
-            return todo;
-        } catch (Exception e) {
-            return null;
-        }
+        // TODO#12-2: CSV 한 줄을 파싱하여 Todo 객체를 생성합니다.
+        // 쉼표(,)를 기준으로 분리하되, 큰따옴표("") 내의 쉼표는 무시합니다.
+        // 각 필드(id, title, status, dueDate, description)를 적절한 타입으로 변환합니다.
+        // 큰따옴표로 감싸진 필드는 따옴표를 제거합니다.
+        // 파싱 중 오류가 발생하면 앞서 정의한 TodoParseException(TODO#5-5)을 발생시켜보세요.
+        return null;
     }
+
+    // TODO#12-3: CsvTodoParser 구현이 완료되었습니다. 다음 단계인 CsvTodoRepository(TODO#13)로 넘어가세요.
 }

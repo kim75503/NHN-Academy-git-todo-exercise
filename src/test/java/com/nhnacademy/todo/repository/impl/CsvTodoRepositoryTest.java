@@ -18,10 +18,15 @@ import java.util.List;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class CsvTodoRepositoryTest {
+    // TODO#14-1: CsvTodoRepository의 기능을 테스트합니다.
 
     private CsvTodoRepository repository;
     private File tempFile;
 
+    /**
+     * @BeforeEach 는 각 테스트가 독립적인 환경에서 실행될 수 있도록 사전 작업을 수행합니다.
+     * 여기서는 임시 CSV 파일을 생성하고 기본 데이터를 작성하여 저장소를 초기화합니다.
+     */
     @BeforeEach
     void setUp() throws IOException {
         tempFile = File.createTempFile("todo", ".csv");
@@ -37,6 +42,11 @@ class CsvTodoRepositoryTest {
         repository = new CsvTodoRepository(tempFile.getAbsolutePath(), new CsvTodoParser());
     }
 
+    /**
+     * @AfterEach 는 각 테스트 메서드 실행 후에 호출되어 정리 작업을 수행합니다.
+     * 테스트에서 생성한 임시 파일이나 리소스를 삭제하여 다음 테스트에 영향을 주지 않도록 합니다.
+     * 참고: https://junit.org/junit5/docs/current/user-guide/#writing-tests-annotations
+     */
     @AfterEach
     void tearDown() {
         if (tempFile != null && tempFile.exists()) {
@@ -47,33 +57,18 @@ class CsvTodoRepositoryTest {
     @Test
     @DisplayName("CSV 파일 로드 테스트")
     void load() {
+        // TODO#14-2: CSV 파일로부터 데이터를 올바르게 로드하는지 테스트하세요.
+        // 예시: List<Todo> todos = repository.findAll();
+        //      assertEquals(3, todos.size());
         List<Todo> todos = repository.findAll();
-
         assertEquals(3, todos.size());
-
-        Todo todo1 = repository.findById(1L).orElseThrow();
-        assertEquals("과제하기", todo1.getTitle());
-        assertEquals(TodoStatus.READY, todo1.getTodoStatus());
-        assertEquals(LocalDate.now().plusDays(1), todo1.getDueDate());
-        assertEquals("자바 과제 제출하기", todo1.getDescription());
-
-        Todo todo2 = repository.findById(2L).orElseThrow();
-        assertEquals("운동하기", todo2.getTitle());
-        assertEquals(TodoStatus.IN_PROGRESS, todo2.getTodoStatus());
-
-        Todo todo3 = repository.findById(3L).orElseThrow();
-        assertEquals("독서하기", todo3.getTitle());
-        assertEquals(TodoStatus.COMPLETED, todo3.getTodoStatus());
     }
 
     @Test
     @DisplayName("새로운 Todo 저장 시 파일에 동기화되는지 테스트")
     void saveSyncTest() {
-        Todo newTodo = new Todo(4L, "테스트", "설명", LocalDate.now());
-        repository.save(newTodo);
-
-        CsvTodoRepository newRepo = new CsvTodoRepository(tempFile.getAbsolutePath(), new CsvTodoParser());
-        assertEquals(4, newRepo.findAll().size());
-        assertEquals("테스트", newRepo.findById(4L).get().getTitle());
+        // TODO#14-3: 새로운 할 일을 저장했을 때 파일에도 반영되는지 테스트하세요.
     }
+
+    // TODO#14-4: CsvTodoRepositoryTest 작성이 완료되었습니다. 다음 단계인 IdGenerator(TODO#15)로 넘어가세요.
 }

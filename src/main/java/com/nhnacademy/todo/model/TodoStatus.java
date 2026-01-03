@@ -1,29 +1,32 @@
 package com.nhnacademy.todo.model;
 
 public enum TodoStatus {
-    COMPLETED("완료"), IN_PROGRESS("진행중"), READY("대기");
+    // TODO#1-1: 진행중(IN_PROGRESS), 완료(COMPLETED) 상태를 정의합니다.
+    // 대기(READY) 상태도 추가합니다.
+    ;
 
     private String status;
 
     public String getStatus() {
-        return status;
+        // TODO#1-3: 상태 문자열을 반환하도록 수정하세요.
+        return null;
     }
 
     TodoStatus(String status) {
-        this.status = status;
+        // TODO#1-4: 생성자를 구현하세요.
     }
 
-    // 문자열(예: "READY")을 넣으면 Enum을 찾아주는 기능
+    /**
+     * TODO#1-2: 문자열을 입력받아 TodoStatus를 반환합니다.
+     * "완료" -> COMPLETED, "진행중" -> IN_PROGRESS, "대기" -> READY
+     * 일치하는 문자열이 없으면 IllegalArgumentException을 던집니다.
+     * @param text "완료", "진행중", "대기" 또는 Enum name (예: "COMPLETED")
+     * @return TodoStatus
+     */
     public static TodoStatus fromString(String text) {
-        try {
-            return TodoStatus.valueOf(text.toUpperCase());
-        } catch (IllegalArgumentException e) {
-            for (TodoStatus b : TodoStatus.values()) {
-                if (b.status.equals(text)) {
-                    return b;
-                }
-            }
-            throw new IllegalArgumentException("일치하는 상태값이 없습니다: " + text);
-        }
+        // TODO#1-2: 문자열을 입력받아 TodoStatus를 반환합니다.
+        return null;
     }
+
+    // TODO#1-5: TodoStatus 구현이 완료되었습니다. 다음 단계인 Todo(TODO#2)로 넘어가세요.
 }

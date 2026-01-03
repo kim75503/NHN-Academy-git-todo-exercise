@@ -1,12 +1,12 @@
 ---
-name: 과제 제출 체크리스트
+name: 실습 제출 체크리스트
 about: TODO구현 - 자가 점검을 위한 항목입니다.
-title: "[STEP 1] ${학번} - ${이름} 과제 제출합니다"
+title: " ${학번} - ${이름} 제출"
 labels: ''
 assignees: ''
 ---
 
-# TODO구현 - STEP 1 구현 평가 및 자가 점검표
+# TODO구현 - 자가 점검표
 구현을 완료한 항목은 대괄호 안에 `x`를 입력하여 `[x]`로 표시해 주세요.
 ---
 
@@ -47,14 +47,19 @@ assignees: ''
 * [ ] `MANIFEST.MF`에 메인 클래스(`com.nhnacademy.todo.App`)가 정확히 지정되어 있는가?
 * [ ] `mvn package` 실행 후 `target/todo.jar`가 생성되는가?
 * [ ] `java -jar target/todo.jar` 명령어를 통해 애플리케이션이 정상적으로 실행되는가?
+* [ ] Maven 빌드 최적화를 위한 플러그인 설정이 적절히 되어 있는가?
 
 ### [추가 2] CSV 파일 기반 저장소 구현
 
 * [ ] `TodoRepository` 인터페이스를 구현한 `CsvTodoRepository` 클래스가 존재하는가?
+* [ ] `Parser<T>` 인터페이스와 `CsvTodoParser` 구현체가 존재하는가?
 * [ ] 모든 Todo 데이터가 `todos.csv` 파일에 영구적으로 저장되고 관리되는가?
 * [ ] 애플리케이션 시작 시 기존 CSV 파일에서 데이터를 로드하여 초기화하는가?
 * [ ] 데이터의 변경(생성, 수정, 삭제)이 발생할 때마다 CSV 파일에 즉시 동기화되는가?
 * [ ] CSV 파일의 필드 구조(`id`, `title`, `status`, `dueDate`, `description`)가 요구사항과 일치하는가?
+* [ ] FileLock을 사용하여 동시성 제어가 구현되어 있는가?
 * [ ] 파일 입출력 시 발생할 수 있는 예외(IOException 등)를 적절히 처리했는가?
+* [ ] 큰따옴표로 감싸진 CSV 필드를 올바르게 파싱할 수 있는가?
+* [ ] 문서화(JavaDoc) 및 코드 주석이 충분히 작성되어 있는가?
 
 

@@ -48,11 +48,11 @@
 
 ## 3. 핵심 인터페이스 (구현해야 할 규격)
 
-학생들은 아래 두 인터페이스를 상속받아 실제 로직(`MemoryTodoRepository`, `DefaultTodoService`)을 작성해야 합니다.
+학생들은 아래 두 인터페이스를 상속받아 실제 로직(`MapTodoRepository`, `ListTodoRepository`, `DefaultTodoService`)을 작성해야 합니다.
 
 ### 3.1 TodoRepository (저장소)
 
-데이터를 저장하고 찾아오는 역할을 합니다.
+데이터를 저장하고 찾아오는 역할을 합니다. 학습자는 `MapTodoRepository`(Map 기반)와 `ListTodoRepository`(List 기반)를 각각 구현하며 자료구조의 차이를 익힙니다.
 
 ```java
 public interface TodoRepository {
@@ -64,6 +64,7 @@ public interface TodoRepository {
     List<Todo> findAllByTitleContains(String keyword);  // 제목 키워드 검색
     List<Todo> findAllByDueDate(LocalDate date);        // 특정 날짜 검색
     List<Todo> findAllByDueDateBetween(LocalDate start, LocalDate end); // 기간 검색
+    boolean existsById(Long id);                        // ID 존재 여부 확인
 }
 
 ```
@@ -75,11 +76,13 @@ public interface TodoRepository {
 ```java
 public interface TodoService {
     void register(String title, LocalDate dueDate);      // 등록
+    void register(String title, String description, LocalDate dueDate); // 설명 포함 등록
     void updateTodo(Long id, String title, String desc, LocalDate date); // 수정
     void updateStatus(Long id, TodoStatus todoStatus);   // 상태 변경
     void remove(Long id);                                // 삭제
     List<Todo> searchByTitle(String keyword);            // 제목 검색
     List<Todo> searchByDate(LocalDate date);             // 날짜 검색
+    List<Todo> searchByRange(LocalDate start, LocalDate end); // 기간 검색
 }
 
 ```
@@ -102,6 +105,7 @@ public interface TodoService {
 * **상태 중복**: 이미 '완료'인 항목을 다시 '완료'로 바꾸려 하면 `AlreadyInStatusException` 발생.
 * **날짜 오류**: 검색 시 시작 날짜가 종료 날짜보다 뒤에 있으면 `InvalidSearchConditionException` 발생.
 * **ID 중복**: 등록하려는 ID가 이미 존재하면 `DuplicateIdException` 발생.
+* **파일 오류 (Checked)**: 파일 저장소 작업 중 예기치 못한 입출력 오류 발생 시 `TodoStorageException` 발생. (Checked Exception 활용 연습)
 
 ---
 
@@ -120,11 +124,37 @@ public interface TodoService {
 ## 7. 학습 도움말
 
 * **Stream API**: 저장소에서 제목이나 날짜로 검색할 때 `filter()`를 사용하면 코드가 아주 간결해집니다.
-* **Optional**: 데이터가 있을 수도 있고 없을 수도 있는 경우(예: ID로 찾기)에 `null` 대신 사용하세요.
-* **Log**: `System.out.println` 대신 `log.info()`를 사용해 실행 기록을 남기는 습관을 들여보세요.
+* **Optional**: 데이터가 있을 수도 있고 없을 수도 있는 경우(예: ID로 찾기)에 `null` 직접 반환 대신 사용합니다. 
+    - **왜 사용하는가?**: 호출자에게 "데이터가 없을 수도 있음"을 명시적으로 알리고, `NullPointerException`을 방지하며, 선언적인 예외 처리(`orElseThrow`)나 기본값 설정(`orElse`)을 가능하게 합니다.
+    - **언제 사용하는가?**: 
+        - **메서드 반환 타입**: 결과가 없을 수 있는 조회 메서드의 반환 타입으로 가장 권장됩니다.
+        - **주의**: 메서드 인자(Parameter)나 클래스의 필드(Field)로 사용하는 것은 권장되지 않습니다. (직렬화 문제 및 설계 의도에 어긋남)
+    - **주요 메서드**:
+        - `isPresent()`, `isEmpty()`: 값의 존재 여부 확인
+        - `ifPresent(Consumer)`: 값이 있을 때만 특정 로직 실행
+        - `orElse(T)`: 값이 없을 때 기본값 반환
+        - `orElseThrow()`: 값이 없을 때 예외 발생 (비즈니스 예외 처리에 유용)
+        - `map()`, `filter()`: Optional 내부 값을 변환하거나 조건에 따라 필터링
+* **Log**: `System.out.println` 대신 `log.info()`, `log.error()` 등을 사용해 실행 기록을 남기는 습관을 들여보세요. 
+    * `private static final Logger log = LoggerFactory.getLogger(YourClass.class);` 와 같이 선언하여 사용합니다.
+    * 로그 레벨은 **TRACE < DEBUG < INFO < WARN < ERROR** 순으로 중요도가 높습니다. 설정된 레벨보다 중요도가 낮은 로그는 출력되지 않습니다.
+    * 로그 레벨을 적절히 선택하여 사용하면 시스템 운영 및 디버깅에 큰 도움이 됩니다:
+        * `ERROR`: 시스템 운영 중 예상치 못한 심각한 오류가 발생했을 때 사용합니다. (예: DB 연결 실패, 필수 파일 누락)
+        * `WARN`: 당장 오류는 아니지만, 잠재적인 문제가 발생할 수 있는 상황이나 주의가 필요할 때 사용합니다. (예: 권장되지 않는 API 호출, 리소스 부족 경고)
+        * `INFO`: 시스템의 주요 상태 변화나 비즈니스적으로 의미 있는 정보를 기록할 때 사용합니다. (예: 서비스 시작/종료, 사용자 등록 완료)
+        * `DEBUG`: 개발 및 디버깅 단계에서 상세한 실행 과정을 추적하기 위해 사용합니다. (예: 쿼리 파라미터 확인, 특정 로직 진입 확인)
+        * `TRACE`: 가장 상세한 정보를 기록하며, DEBUG보다 더 세밀한 추적이 필요할 때 사용합니다. (예: 메서드 시작/끝, 루프 내부 변수 값 확인)
 
 
-## 7. Reference
+## 8. 제출 방법
+
+과제 제출 시 아래 형식으로 브랜치를 생성하여 제출해 주세요.
+
+* **브랜치 명**: `feature/${학번}` (예: `feature/20260101`)
+
+---
+
+## 9. Reference
 
 * Java Stream API 문서: https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html
 * Optional 가이드: https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html

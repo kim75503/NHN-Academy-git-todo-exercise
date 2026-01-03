@@ -30,10 +30,10 @@ CSV 파일의 데이터를 객체로 변환하는 범용적인 구조를 위해 
 ## 2. CsvTodoRepository 구현 요구사항
 
 ### 1. 기본 동작
-- `MemoryTodoRepository`를 상속(`extends`)받아 구현하는 것을 권장합니다. (상속을 사용하지 않을 경우 `TodoRepository` 인터페이스를 직접 구현해야 합니다.)
+- `MapTodoRepository`를 상속(`extends`)받아 구현하는 것을 권장합니다. (상속을 사용하지 않을 경우 `TodoRepository` 인터페이스를 직접 구현해야 합니다.)
 - 모든 Todo 데이터는 `todos.csv` 파일에 저장하여 영구적으로 관리합니다.
 - **의존성 주입**: 생성자를 통해 `filePath`와 `Parser<Todo>`를 주입받아 사용합니다.
-- **내부 저장소**: 부모 클래스인 `MemoryTodoRepository`의 저장소(Map)를 활용합니다.
+- **내부 저장소**: 부모 클래스인 `MapTodoRepository`의 저장소(storage)를 활용합니다.
 - 애플리케이션 시작 시, 주입된 `Parser`를 사용하여 기존 CSV 파일에서 데이터를 로드하고 메모리 저장소를 초기화합니다.
 - 데이터의 변경 사항(생성, 수정, 삭제)은 즉시 CSV 파일에 동기화(`syncToFile`)되어야 합니다.
 
@@ -61,8 +61,8 @@ CSV 파일의 데이터를 객체로 변환하는 범용적인 구조를 위해 
       List<T> parse(String filePath);
   }
   ```
-- **Repository 상속 구조**: `CsvTodoRepository`를 처음부터 끝까지 구현하기보다는, 이미 메모리 기반으로 동작하는 `MemoryTodoRepository`를 상속(`extends`)받아 기능을 확장하는 것을 권장합니다.
-  - `MemoryTodoRepository`는 이미 `Map` 저장소와 기본적인 CRUD 기능을 가지고 있습니다.
+- **Repository 상속 구조**: `CsvTodoRepository`를 처음부터 끝까지 구현하기보다는, 이미 메모리 기반으로 동작하는 `MapTodoRepository`를 상속(`extends`)받아 기능을 확장하는 것을 권장합니다.
+  - `MapTodoRepository`는 이미 `ConcurrentHashMap` 저장소와 기본적인 CRUD 기능을 가지고 있습니다.
   - `CsvTodoRepository`에서는 데이터의 변경이 일어나는 메서드(`save`, `update`, `deleteById`)를 오버라이딩(`@Override`)하여, 부모의 기능을 호출한 뒤 파일에 동기화(`syncToFile`)하는 로직만 추가하면 코드를 훨씬 간결하게 유지할 수 있습니다.
   - **힌트**: `super.save(todo)`와 같이 부모 클래스의 메서드를 활용하세요.
 
