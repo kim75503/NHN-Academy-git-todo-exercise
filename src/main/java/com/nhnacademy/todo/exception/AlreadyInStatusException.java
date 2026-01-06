@@ -14,6 +14,10 @@ import com.nhnacademy.todo.model.TodoStatus;
  *    - 실행 시점(Runtime)에 발생하며 컴파일 시 처리를 강제하지 않습니다.
  *    - 주로 프로그래머의 실수(NullPointer, IllegalArgument 등)로 인해 발생합니다.
  *    - 최근 Java 개발 트렌드는 비즈니스 로직 예외를 Unchecked Exception으로 정의하여 코드를 깔끔하게 유지하는 편입니다.
+ *
+ * [참고 링크]
+ * - Java Exceptions 가이드: https://dev.java/learn/exceptions/
+ * - Checked vs Unchecked Exceptions (Baeldung): https://www.baeldung.com/java-checked-unchecked-exceptions
  */
 public class AlreadyInStatusException {
     // TODO#5-1: 이미 동일한 상태일 때 발생하는 예외를 구현하세요.

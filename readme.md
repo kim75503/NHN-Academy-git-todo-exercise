@@ -135,6 +135,10 @@ public interface TodoService {
         - `orElse(T)`: 값이 없을 때 기본값 반환
         - `orElseThrow()`: 값이 없을 때 예외 발생 (비즈니스 예외 처리에 유용)
         - `map()`, `filter()`: Optional 내부 값을 변환하거나 조건에 따라 필터링
+* **Generic (제네릭)**: 클래스나 인터페이스에서 사용할 타입을 미리 정하지 않고, 실제 사용할 때 파라미터로 지정하는 기법입니다.
+    - **타입 파라미터 (<T>)**: 관례적으로 Type의 약자인 `T`를 많이 사용하며, 구현 시 실제 클래스명(예: `Todo`)으로 대체됩니다.
+    - **이점**: 컴파일 시점에 타입을 체크해주어 안정성을 높이고, 형변환(Casting) 번거로움을 줄여줍니다.
+    - **Parser<T>**: 이번 실습에서 CSV 파서 인터페이스를 제네릭으로 설계하여, 향후 Todo 외에 다른 객체도 파싱할 수 있는 구조를 학습합니다.
 * **Log**: `System.out.println` 대신 `log.info()`, `log.error()` 등을 사용해 실행 기록을 남기는 습관을 들여보세요. 
     * `private static final Logger log = LoggerFactory.getLogger(YourClass.class);` 와 같이 선언하여 사용합니다.
     * 로그 레벨은 **TRACE < DEBUG < INFO < WARN < ERROR** 순으로 중요도가 높습니다. 설정된 레벨보다 중요도가 낮은 로그는 출력되지 않습니다.
@@ -159,7 +163,13 @@ public interface TodoService {
 * Java Stream API 문서: https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html
 * Optional 가이드: https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html
 * JUnit 5 사용법: https://junit.org/junit5/docs/current/user-guide/
+* JUnit 5 Annotation 가이드 (Baeldung): https://www.baeldung.com/junit-5-annotations
 * Mockito 튜토리얼: https://site.mockito.org/
+* Mockito 입문 (Baeldung): https://www.baeldung.com/mockito-series
 * Java 로깅 가이드: https://www.slf4j.org/manual.html
+* SLF4J & Logback 사용법 (Baeldung): https://www.baeldung.com/slf4j-with-logback
+* Optional 활용 가이드 (Baeldung): https://www.baeldung.com/java-optional
+* Java Generics 가이드 (Baeldung): https://www.baeldung.com/java-generics
+* Java Exceptions 가이드 (Baeldung): https://www.baeldung.com/java-exceptions
 
 

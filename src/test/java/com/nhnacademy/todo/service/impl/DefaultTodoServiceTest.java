@@ -41,6 +41,12 @@ class DefaultTodoServiceTest {
         todoService = new DefaultTodoService(todoRepository);
     }
 
+    /**
+     * [참고 링크]
+     * - Mockito Series (Baeldung): https://www.baeldung.com/mockito-series
+     * - Mockito Verify (Baeldung): https://www.baeldung.com/mockito-verify
+     */
+
     @Test
     @DisplayName("Todo 등록 - 유효한 입력시 성공")
     void register_ValidTodo_Success() {

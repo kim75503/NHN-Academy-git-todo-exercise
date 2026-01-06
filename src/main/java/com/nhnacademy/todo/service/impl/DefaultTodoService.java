@@ -40,6 +40,7 @@ public class DefaultTodoService implements TodoService {
         
         // TODO#18-2-1: 로깅 예시를 참고하여 등록 시작을 알리는 로그를 남겨보세요.
         // 예시: log.info("Registering todo with title: {}, dueDate: {}", title, dueDate);
+        // 참고(Baeldung): https://www.baeldung.com/slf4j-with-logback
     }
 
     @Override
@@ -61,6 +62,7 @@ public class DefaultTodoService implements TodoService {
         // [Optional 활용 포인트]
         // - if (todo == null) 대신 orElseThrow()를 사용하면 한 줄로 "값 가져오기 + 예외 처리"가 가능합니다.
         // - 이를 통해 비즈니스 로직에 더 집중할 수 있고 코드가 선언적으로 변합니다.
+        // - 참고: https://www.baeldung.com/java-optional-or-else-vs-or-else-get
         // 이 때 Optional의 orElseThrow()를 사용하여 ID가 없으면 TodoNotFoundException을 발생시키세요.
     }
 

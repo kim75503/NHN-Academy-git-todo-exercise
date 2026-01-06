@@ -20,6 +20,10 @@ public interface TodoRepository {
      * - 왜 return 타입으로 사용하는가?
      *   호출자에게 "값이 없을 수도 있음"을 명시적으로 알리고, null을 직접 다루는 위험을 줄이기 위함입니다.
      *   저장이 실패할 가능성(예: 중복 ID 등)이 있거나, 저장된 객체를 안전하게 전달하기 위해 사용합니다.
+     * 
+     * [참고 링크]
+     * - Java Optional 공식 가이드: https://dev.java/learn/optional/
+     * - Java Optional 가이드 (Baeldung): https://www.baeldung.com/java-optional
      */
     Optional<Todo> save(Todo todo);
 
