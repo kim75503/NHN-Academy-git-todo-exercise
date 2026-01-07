@@ -1,4 +1,4 @@
-# 추가구현1 - Maven 실행 가능한 JAR 파일 생성하기
+# 추가 구현 1 - 실행 가능한 JAR 파일 만들기
 
 ## Maven Shade Plugin 소개
 
