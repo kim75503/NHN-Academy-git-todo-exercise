@@ -1,10 +1,10 @@
 package com.nhnacademy.todo.repository;
 
-import com.nhnacademy.todo.model.Todo;
-
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
+
+import com.nhnacademy.todo.model.Todo;
 
 /**
  * Todo 저장소 인터페이스입니다.

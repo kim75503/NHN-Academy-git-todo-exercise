@@ -14,12 +14,15 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.time.LocalDate;
 import java.util.List;
+import java.time.LocalDate;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class CsvTodoRepositoryTest {
     // TODO#14-1: CsvTodoRepository의 기능을 테스트합니다.
 
+    
     private CsvTodoRepository repository;
     private File tempFile;
 
@@ -68,6 +71,16 @@ class CsvTodoRepositoryTest {
     @DisplayName("새로운 Todo 저장 시 파일에 동기화되는지 테스트")
     void saveSyncTest() {
         // TODO#14-3: 새로운 할 일을 저장했을 때 파일에도 반영되는지 테스트하세요.
+        Todo newTodo = new Todo(4L, "새 할 일","파일 동기화 확인", LocalDate.now());
+        newTodo.updateTodoStatus(TodoStatus.READY);
+        repository.save(newTodo);
+
+        CsvTodoRepository reloaded = new CsvTodoRepository(tempFile.getAbsolutePath(), new CsvTodoParser());
+        List<Todo> todos = reloaded.findAll();
+
+        assertEquals(4, todos.size());
+        assertTrue(todos.stream().anyMatch(t -> t.getId() == 4L));
+        
     }
 
     // TODO#14-4: CsvTodoRepositoryTest 작성이 완료되었습니다. 다음 단계인 IdGenerator(TODO#15)로 넘어가세요.

@@ -19,8 +19,12 @@ import com.nhnacademy.todo.model.TodoStatus;
  * - Java Exceptions 가이드: https://dev.java/learn/exceptions/
  * - Checked vs Unchecked Exceptions (Baeldung): https://www.baeldung.com/java-checked-unchecked-exceptions
  */
-public class AlreadyInStatusException {
+public class AlreadyInStatusException extends RuntimeException {
     // TODO#5-1: 이미 동일한 상태일 때 발생하는 예외를 구현하세요.
     // 어떤 예외(RuntimeException 등)를 상속받아야 할지 고민해보세요.
-    // 생성자에서 상태(TodoStatus)를 받아 적절한 메시지를 설정하세요.
+    // 생성자에서 상태(TodoStatus)를 받아 적절한 메시지를 설정하세요.   
+
+    public AlreadyInStatusException(TodoStatus todoStatus){
+        super("이미 동일한 상태 입니다: " + todoStatus);
+    }
 }

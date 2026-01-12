@@ -16,7 +16,7 @@ import java.util.Scanner;
 public class App {
     // TODO#0: SLF4J Logger를 선언하세요.
     // private static final Logger log = LoggerFactory.getLogger(App.class);
-    private static final Logger log = null;
+    private static final Logger log = LoggerFactory.getLogger(App.class);
 
     private static TodoService todoService;
     private static Scanner scanner;

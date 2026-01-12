@@ -1,0 +1,53 @@
+2026-01-09 13:41:50.743 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 13:53:29.793 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 13:53:29.810 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 13:53:29.810 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo7967115024194811106.csv
+2026-01-09 13:53:29.812 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo7967115024194811106.csv (count=4)
+2026-01-09 13:53:31.893 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 13:53:31.907 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 13:53:31.908 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo5316724017341286784.csv
+2026-01-09 13:53:31.911 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo5316724017341286784.csv (count=4)
+2026-01-09 14:03:11.301 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:03:11.311 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:03:11.311 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo11557361855927552099.csv
+2026-01-09 14:03:11.313 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo11557361855927552099.csv (count=4)
+2026-01-09 14:03:12.959 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:03:12.971 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:03:12.971 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo12312870629661856412.csv
+2026-01-09 14:03:12.973 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo12312870629661856412.csv (count=4)
+2026-01-09 14:25:57.149 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:25:57.160 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:25:57.161 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo4856194222852883804.csv
+2026-01-09 14:25:57.164 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo4856194222852883804.csv (count=4)
+2026-01-09 14:41:10.277 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:41:10.297 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:41:10.297 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo14702442010513946033.csv
+2026-01-09 14:41:10.299 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo14702442010513946033.csv (count=4)
+2026-01-09 14:41:12.115 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:41:12.129 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:41:12.131 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo4753816812815435071.csv
+2026-01-09 14:41:12.133 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo4753816812815435071.csv (count=4)
+2026-01-09 14:48:24.344 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:48:24.358 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:48:24.358 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo3348415263616716427.csv
+2026-01-09 14:48:24.360 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo3348415263616716427.csv (count=4)
+2026-01-09 14:48:25.732 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:48:25.743 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:48:25.743 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo5557953718510628357.csv
+2026-01-09 14:48:25.746 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo5557953718510628357.csv (count=4)
+2026-01-09 14:55:35.303 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:55:35.317 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:55:35.317 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo5069684560438961057.csv
+2026-01-09 14:55:35.319 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo5069684560438961057.csv (count=4)
+2026-01-09 14:55:35.320 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 4건
+2026-01-09 14:55:36.871 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:55:36.881 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 3건
+2026-01-09 14:55:36.882 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Starting file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo7828878910949760572.csv
+2026-01-09 14:55:36.884 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - Finished file synchronization to: /var/folders/7p/pctqkcqx7sj8w097j3xrzmc00000gn/T/todo7828878910949760572.csv (count=4)
+2026-01-09 14:55:36.885 [main] DEBUG c.n.t.r.impl.CsvTodoRepository - CSV 로드 완료: 4건
+2026-01-09 16:50:25.232 [main] INFO  c.n.t.s.impl.DefaultTodoService - Registering todo with title: Test Todo, dueDate: 2026-01-09
+2026-01-09 16:50:29.062 [main] INFO  c.n.t.s.impl.DefaultTodoService - Registering todo with title: Test Todo, dueDate: 2026-01-09
+2026-01-09 16:50:32.357 [main] INFO  c.n.t.s.impl.DefaultTodoService - Registering todo with title: Test Todo, dueDate: 2026-01-09
+2026-01-09 16:50:37.452 [main] INFO  c.n.t.s.impl.DefaultTodoService - Registering todo with title: Test Todo, dueDate: 2026-01-09
+2026-01-09 16:50:43.095 [main] INFO  c.n.t.s.impl.DefaultTodoService - Registering todo with title: Test Todo, dueDate: 2026-01-09
+2026-01-09 17:34:16.491 [main] INFO  c.n.t.s.impl.DefaultTodoService - Registering todo with title: Test, dueDate: 2026-01-09

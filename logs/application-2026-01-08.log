@@ -1,0 +1,1493 @@
+2026-01-08 17:34:45.907 [main] INFO  com.nhnacademy.todo.App - Starting Todo Management System...
+2026-01-08 17:34:56.711 [main] ERROR com.nhnacademy.todo.App - An error occurred: Text '4' could not be parsed at index 0
+java.time.format.DateTimeParseException: Text '4' could not be parsed at index 0
+	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2108)
+	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:2010)
+	at java.base/java.time.LocalDate.parse(LocalDate.java:435)
+	at java.base/java.time.LocalDate.parse(LocalDate.java:420)
+	at com.nhnacademy.todo.App.registerTodo(App.java:78)
+	at com.nhnacademy.todo.App.processMenuChoice(App.java:55)
+	at com.nhnacademy.todo.App.main(App.java:34)
+2026-01-08 17:34:59.909 [main] INFO  com.nhnacademy.todo.App - Exiting Todo Management System. Goodbye!
+2026-01-08 17:40:22.713 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:40:22.715 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@6ffab045
+2026-01-08 17:40:22.717 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 17:40:22.717 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 17:40:22.719 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 17:40:22.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:40:22.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@31024624
+2026-01-08 17:40:22.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 17:40:22.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@31024624
+2026-01-08 17:40:22.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@25bcd0c7
+2026-01-08 17:40:22.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 17:40:22.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@31024624]
+2026-01-08 17:40:22.724 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 17:40:22.726 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:40:22.726 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@4b6579e8
+2026-01-08 17:40:22.726 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 17:40:22.726 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:40:22.726 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@4b6579e8]
+2026-01-08 17:40:22.727 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 17:40:22.728 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:40:22.728 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@6c6357f9
+2026-01-08 17:40:22.728 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 17:40:22.728 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 17:40:22.729 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 17:40:22.729 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 17:40:22.731 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:40:22.731 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@6d8792db
+2026-01-08 17:40:22.731 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 17:40:22.731 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 17:40:22.732 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 17:40:22.732 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 17:40:22.734 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:40:22.734 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5d25e6bb
+2026-01-08 17:40:22.734 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 17:40:22.734 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 17:40:22.735 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:40:22.735 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@9d157ff
+2026-01-08 17:40:22.736 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 17:40:22.737 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:40:22.737 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 17:40:22.738 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 17:40:22.739 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:40:22.739 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5df417a7
+2026-01-08 17:40:22.739 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 17:40:22.739 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 17:40:22.740 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 17:40:22.740 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 17:40:22.740 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 17:40:22.741 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:40:22.742 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1cb3ec38
+2026-01-08 17:40:22.742 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 17:40:22.742 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:40:22.742 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1cb3ec38]
+2026-01-08 17:40:22.742 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 17:48:30.468 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:30.470 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@63fdab07
+2026-01-08 17:48:30.474 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 17:48:30.476 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 17:48:50.593 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:50.595 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@45905bff
+2026-01-08 17:48:50.599 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 17:48:50.599 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 17:48:50.601 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 17:48:50.606 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:50.607 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5dd91bca
+2026-01-08 17:48:50.607 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 17:48:50.607 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@5dd91bca
+2026-01-08 17:48:50.607 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@40cb698e
+2026-01-08 17:48:50.608 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 17:48:50.608 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@5dd91bca]
+2026-01-08 17:48:50.609 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 17:48:50.612 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:50.612 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@4d18aa28
+2026-01-08 17:48:50.613 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 17:48:50.613 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:48:50.613 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@4d18aa28]
+2026-01-08 17:48:50.613 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 17:48:50.616 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:50.616 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@7756c3cd
+2026-01-08 17:48:50.616 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 17:48:50.617 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 17:48:50.618 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 17:48:50.619 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 17:48:50.621 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:50.621 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@6cfcd46d
+2026-01-08 17:48:50.621 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 17:48:50.621 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 17:48:50.621 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 17:48:50.621 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 17:48:50.622 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:50.623 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5c8eee0f
+2026-01-08 17:48:50.623 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 17:48:50.623 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 17:48:50.625 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:50.625 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@26425897
+2026-01-08 17:48:50.625 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 17:48:50.625 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:48:50.625 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 17:48:50.626 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 17:48:50.627 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:50.627 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@58c34bb3
+2026-01-08 17:48:50.628 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 17:48:50.628 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 17:48:50.628 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 17:48:50.628 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 17:48:50.628 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 17:48:50.629 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:50.630 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@62f4ff3b
+2026-01-08 17:48:50.630 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 17:48:50.630 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:48:50.630 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@62f4ff3b]
+2026-01-08 17:48:50.630 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 17:48:52.947 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:52.949 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@592e843a
+2026-01-08 17:48:52.954 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 17:48:52.954 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 17:48:52.955 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 17:48:52.960 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:52.961 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 17:48:52.962 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 17:48:52.962 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 17:48:52.962 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@4204541c
+2026-01-08 17:48:52.962 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 17:48:52.962 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@60d8c0dc]
+2026-01-08 17:48:52.962 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 17:48:52.964 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:52.964 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1849db1a
+2026-01-08 17:48:52.965 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 17:48:52.965 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:48:52.965 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1849db1a]
+2026-01-08 17:48:52.965 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 17:48:52.968 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:52.968 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1ca25c47
+2026-01-08 17:48:52.968 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 17:48:52.969 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 17:48:52.969 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 17:48:52.970 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 17:48:52.971 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:52.972 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@62679465
+2026-01-08 17:48:52.972 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 17:48:52.972 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 17:48:52.973 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 17:48:52.973 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 17:48:52.974 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:52.974 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5b6813df
+2026-01-08 17:48:52.975 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 17:48:52.975 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 17:48:52.977 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:52.977 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2b58f754
+2026-01-08 17:48:52.978 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 17:48:52.978 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:48:52.978 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 17:48:52.979 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 17:48:52.980 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:52.980 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2552f2cb
+2026-01-08 17:48:52.980 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 17:48:52.981 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 17:48:52.981 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 17:48:52.981 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 17:48:52.981 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 17:48:52.983 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:48:52.983 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2cf23c81
+2026-01-08 17:48:52.984 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 17:48:52.985 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:48:52.985 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@2cf23c81]
+2026-01-08 17:48:52.985 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 17:50:25.111 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:25.113 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@56c698e3
+2026-01-08 17:50:25.117 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 17:50:25.117 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 17:50:25.119 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 17:50:25.124 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:25.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 17:50:25.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 17:50:25.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 17:50:25.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@3b2c0e88
+2026-01-08 17:50:25.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 17:50:25.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1e7aa82b]
+2026-01-08 17:50:25.126 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 17:50:25.128 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:25.128 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@4b3a45f1
+2026-01-08 17:50:25.128 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 17:50:25.128 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:50:25.128 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@4b3a45f1]
+2026-01-08 17:50:25.128 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 17:50:25.130 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:25.130 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3eeb318f
+2026-01-08 17:50:25.131 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 17:50:25.131 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 17:50:25.131 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 17:50:25.132 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 17:50:25.133 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:25.133 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@20f12539
+2026-01-08 17:50:25.134 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 17:50:25.135 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 17:50:25.135 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 17:50:25.135 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 17:50:25.137 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:25.137 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@13cf7d52
+2026-01-08 17:50:25.137 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 17:50:25.137 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 17:50:25.139 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:25.140 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5d2a4eed
+2026-01-08 17:50:25.140 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 17:50:25.140 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:50:25.140 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 17:50:25.140 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 17:50:25.141 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:25.141 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3f0846c6
+2026-01-08 17:50:25.142 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 17:50:25.142 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 17:50:25.142 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 17:50:25.142 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 17:50:25.142 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 17:50:25.144 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:25.144 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@7e22550a
+2026-01-08 17:50:25.144 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 17:50:25.145 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:50:25.145 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@7e22550a]
+2026-01-08 17:50:25.145 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 17:50:27.306 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:27.307 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@592e843a
+2026-01-08 17:50:27.312 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 17:50:27.312 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 17:50:27.313 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 17:50:27.319 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:27.319 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 17:50:27.319 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 17:50:27.319 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 17:50:27.320 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@4204541c
+2026-01-08 17:50:27.320 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 17:50:27.320 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@60d8c0dc]
+2026-01-08 17:50:27.320 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 17:50:27.323 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:27.323 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1849db1a
+2026-01-08 17:50:27.324 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 17:50:27.325 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:50:27.325 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1849db1a]
+2026-01-08 17:50:27.325 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 17:50:27.329 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:27.329 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1ca25c47
+2026-01-08 17:50:27.329 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 17:50:27.329 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 17:50:27.330 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 17:50:27.331 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 17:50:27.335 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:27.335 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@62679465
+2026-01-08 17:50:27.336 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 17:50:27.336 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 17:50:27.336 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 17:50:27.336 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 17:50:27.338 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:27.338 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5b6813df
+2026-01-08 17:50:27.339 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 17:50:27.339 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 17:50:27.342 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:27.343 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2b58f754
+2026-01-08 17:50:27.343 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 17:50:27.343 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:50:27.343 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 17:50:27.343 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 17:50:27.346 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:27.347 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2552f2cb
+2026-01-08 17:50:27.347 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 17:50:27.347 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 17:50:27.347 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 17:50:27.347 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 17:50:27.348 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 17:50:27.349 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:27.350 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2cf23c81
+2026-01-08 17:50:27.350 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 17:50:27.350 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:50:27.350 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@2cf23c81]
+2026-01-08 17:50:27.350 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 17:50:44.382 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:44.383 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@63fdab07
+2026-01-08 17:50:44.388 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 17:50:44.390 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 17:50:48.608 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:50:48.609 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@63fdab07
+2026-01-08 17:50:48.624 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 17:50:48.639 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 17:51:20.350 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:51:20.351 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@63fdab07
+2026-01-08 17:51:20.356 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 17:51:20.356 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 17:51:20.358 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 17:51:30.033 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:51:30.034 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@63fdab07
+2026-01-08 17:51:30.037 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 17:51:30.038 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 17:51:38.486 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 17:51:38.487 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@63fdab07
+2026-01-08 17:51:38.491 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 17:51:38.491 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 17:51:38.491 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@63fdab07]
+2026-01-08 17:51:38.493 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 18:58:13.022 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 18:58:13.023 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: com.nhnacademy.todo.model.Todo@696f0212
+2026-01-08 18:58:13.029 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 시작
+2026-01-08 18:58:13.030 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 과거 날짜: 2026-01-07
+2026-01-08 18:58:13.032 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 완료
+2026-01-08 18:58:13.038 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 18:58:13.038 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: com.nhnacademy.todo.model.Todo@3b2c0e88
+2026-01-08 18:58:13.038 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 시작
+2026-01-08 18:58:13.039 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 완료
+2026-01-08 18:58:13.041 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 18:58:13.041 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: com.nhnacademy.todo.model.Todo@17a87e37
+2026-01-08 18:58:13.041 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 시작
+2026-01-08 18:58:13.041 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID = 0 예외 발생 확인
+2026-01-08 18:58:13.041 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID < 0 예외 발생 확인
+2026-01-08 18:58:13.041 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 완료
+2026-01-08 18:58:13.045 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 18:58:13.045 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: com.nhnacademy.todo.model.Todo@6da00fb9
+2026-01-08 18:58:13.045 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 시작
+2026-01-08 18:58:13.046 [main] DEBUG com.nhnacademy.todo.model.TodoTest - null 제목 예외 발생 확인
+2026-01-08 18:58:13.046 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 빈 문자열 제목 예외 발생 확인
+2026-01-08 18:58:13.046 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 공백 제목 예외 발생 확인
+2026-01-08 18:58:13.047 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 완료
+2026-01-08 18:58:13.048 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 18:58:13.048 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: com.nhnacademy.todo.model.Todo@13cf7d52
+2026-01-08 18:58:13.048 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 시작
+2026-01-08 18:58:13.048 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 요청 값 - title: Test Todo updated, desc: Test Description updated, due: 2026-01-09
+2026-01-08 18:58:13.048 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 후 Todo 상태: com.nhnacademy.todo.model.Todo@13cf7d52
+2026-01-08 18:58:13.048 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 완료
+2026-01-08 18:58:14.783 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 18:58:14.787 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: com.nhnacademy.todo.model.Todo@180e6ac4
+2026-01-08 18:58:14.820 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 시작
+2026-01-08 18:58:14.824 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 과거 날짜: 2026-01-07
+2026-01-08 18:58:14.826 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 완료
+2026-01-08 18:58:14.847 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 18:58:14.847 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: com.nhnacademy.todo.model.Todo@5bda80bf
+2026-01-08 18:58:14.847 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 시작
+2026-01-08 18:58:14.848 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 완료
+2026-01-08 18:58:14.850 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 18:58:14.850 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: com.nhnacademy.todo.model.Todo@6a62689d
+2026-01-08 18:58:14.851 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 시작
+2026-01-08 18:58:14.852 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID = 0 예외 발생 확인
+2026-01-08 18:58:14.853 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID < 0 예외 발생 확인
+2026-01-08 18:58:14.853 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 완료
+2026-01-08 18:58:14.856 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 18:58:14.857 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: com.nhnacademy.todo.model.Todo@79e18e38
+2026-01-08 18:58:14.858 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 시작
+2026-01-08 18:58:14.858 [main] DEBUG com.nhnacademy.todo.model.TodoTest - null 제목 예외 발생 확인
+2026-01-08 18:58:14.859 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 빈 문자열 제목 예외 발생 확인
+2026-01-08 18:58:14.859 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 공백 제목 예외 발생 확인
+2026-01-08 18:58:14.859 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 완료
+2026-01-08 18:58:14.864 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 18:58:14.864 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: com.nhnacademy.todo.model.Todo@5fcacc0
+2026-01-08 18:58:14.864 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 시작
+2026-01-08 18:58:14.865 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 요청 값 - title: Test Todo updated, desc: Test Description updated, due: 2026-01-09
+2026-01-08 18:58:14.865 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 후 Todo 상태: com.nhnacademy.todo.model.Todo@5fcacc0
+2026-01-08 18:58:14.865 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 완료
+2026-01-08 19:00:00.630 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:00.631 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@56c698e3
+2026-01-08 19:00:00.636 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:00:00.637 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:00:00.639 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:00:00.644 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:00.645 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 19:00:00.645 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:00:00.645 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 19:00:00.645 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@3b2c0e88
+2026-01-08 19:00:00.645 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:00:00.646 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1e7aa82b]
+2026-01-08 19:00:00.647 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:00:00.648 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:00.649 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@4b3a45f1
+2026-01-08 19:00:00.649 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:00:00.649 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:00:00.649 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@4b3a45f1]
+2026-01-08 19:00:00.649 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:00:00.651 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:00.651 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3eeb318f
+2026-01-08 19:00:00.651 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:00:00.652 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:00:00.652 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:00:00.652 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:00:00.654 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:00.654 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@20f12539
+2026-01-08 19:00:00.655 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:00:00.655 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:00:00.655 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:00:00.655 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:00:00.657 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:00.657 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@13cf7d52
+2026-01-08 19:00:00.657 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:00:00.657 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:00:00.658 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:00.658 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5d2a4eed
+2026-01-08 19:00:00.659 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:00:00.659 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:00:00.659 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:00:00.659 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:00:00.662 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:00.662 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3f0846c6
+2026-01-08 19:00:00.663 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:00:00.663 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:00:00.663 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:00:00.664 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:00:00.664 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:00:00.665 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:00.665 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@7e22550a
+2026-01-08 19:00:00.665 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:00:00.666 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:00:00.666 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@7e22550a]
+2026-01-08 19:00:00.666 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 19:00:02.084 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:02.085 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@592e843a
+2026-01-08 19:00:02.088 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:00:02.088 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:00:02.090 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:00:02.094 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:02.094 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 19:00:02.094 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:00:02.094 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 19:00:02.094 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@4204541c
+2026-01-08 19:00:02.095 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:00:02.095 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@60d8c0dc]
+2026-01-08 19:00:02.096 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:00:02.100 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:02.100 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1849db1a
+2026-01-08 19:00:02.101 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:00:02.101 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:00:02.101 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1849db1a]
+2026-01-08 19:00:02.101 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:00:02.105 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:02.106 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1ca25c47
+2026-01-08 19:00:02.106 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:00:02.106 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:00:02.107 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:00:02.108 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:00:02.110 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:02.111 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@62679465
+2026-01-08 19:00:02.111 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:00:02.111 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:00:02.111 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:00:02.112 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:00:02.114 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:02.115 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5b6813df
+2026-01-08 19:00:02.116 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:00:02.116 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:00:02.118 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:02.118 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2b58f754
+2026-01-08 19:00:02.118 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:00:02.118 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:00:02.118 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:00:02.118 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:00:02.120 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:02.120 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2552f2cb
+2026-01-08 19:00:02.120 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:00:02.120 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:00:02.121 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:00:02.121 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:00:02.121 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:00:02.124 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:00:02.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2cf23c81
+2026-01-08 19:00:02.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:00:02.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:00:02.126 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@2cf23c81]
+2026-01-08 19:00:02.126 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 19:03:03.717 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:03.718 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@56c698e3
+2026-01-08 19:03:03.722 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:03:03.722 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:03:03.724 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:03:03.730 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:03.730 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 19:03:03.731 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:03:03.731 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 19:03:03.731 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@3b2c0e88
+2026-01-08 19:03:03.731 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:03:03.731 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1e7aa82b]
+2026-01-08 19:03:03.733 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:03:03.734 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:03.734 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@4b3a45f1
+2026-01-08 19:03:03.735 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:03:03.735 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:03:03.735 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@4b3a45f1]
+2026-01-08 19:03:03.735 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:03:03.737 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:03.737 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3eeb318f
+2026-01-08 19:03:03.737 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:03:03.737 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:03:03.738 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:03:03.738 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:03:03.740 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:03.740 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@20f12539
+2026-01-08 19:03:03.740 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:03:03.740 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:03:03.741 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:03:03.741 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:03:03.743 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:03.743 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@13cf7d52
+2026-01-08 19:03:03.744 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:03:03.744 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:03:03.746 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:03.746 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5d2a4eed
+2026-01-08 19:03:03.747 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:03:03.747 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:03:03.747 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:03:03.747 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:03:03.749 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:03.749 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3f0846c6
+2026-01-08 19:03:03.750 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:03:03.750 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:03:03.750 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:03:03.751 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:03:03.751 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:03:03.753 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:03.754 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@7e22550a
+2026-01-08 19:03:03.754 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:03:03.754 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:03:03.754 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@7e22550a]
+2026-01-08 19:03:03.754 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 19:03:05.272 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:05.273 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@592e843a
+2026-01-08 19:03:05.277 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:03:05.278 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:03:05.281 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:03:05.289 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:05.290 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 19:03:05.290 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:03:05.290 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 19:03:05.290 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@4204541c
+2026-01-08 19:03:05.290 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:03:05.290 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@60d8c0dc]
+2026-01-08 19:03:05.291 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:03:05.294 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:05.295 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1849db1a
+2026-01-08 19:03:05.295 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:03:05.295 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:03:05.295 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1849db1a]
+2026-01-08 19:03:05.295 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:03:05.301 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:05.301 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1ca25c47
+2026-01-08 19:03:05.302 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:03:05.302 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:03:05.302 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:03:05.303 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:03:05.304 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:05.305 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@62679465
+2026-01-08 19:03:05.305 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:03:05.305 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:03:05.305 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:03:05.305 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:03:05.309 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:05.310 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5b6813df
+2026-01-08 19:03:05.311 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:03:05.311 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:03:05.312 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:05.313 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2b58f754
+2026-01-08 19:03:05.313 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:03:05.313 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:03:05.313 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:03:05.313 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:03:05.315 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:05.316 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2552f2cb
+2026-01-08 19:03:05.317 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:03:05.317 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:03:05.317 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:03:05.318 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:03:05.318 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:03:05.319 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:05.319 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2cf23c81
+2026-01-08 19:03:05.320 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:03:05.320 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:03:05.320 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@2cf23c81]
+2026-01-08 19:03:05.320 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 19:03:26.967 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:26.969 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@63fdab07
+2026-01-08 19:03:26.972 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:03:26.972 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:03:26.972 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@63fdab07]
+2026-01-08 19:03:26.972 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 19:03:27.650 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:03:27.651 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@63fdab07
+2026-01-08 19:03:27.654 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:03:27.654 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:03:27.654 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@63fdab07]
+2026-01-08 19:03:27.654 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: false
+2026-01-08 19:09:18.922 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:18.924 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@63fdab07
+2026-01-08 19:09:18.930 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:09:18.930 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:18.930 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@63fdab07]
+2026-01-08 19:09:18.930 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 19:09:18.932 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 19:09:24.394 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:24.395 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@56c698e3
+2026-01-08 19:09:24.398 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:09:24.399 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:09:24.401 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:09:24.405 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:24.405 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 19:09:24.405 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:09:24.406 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 19:09:24.406 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@3b2c0e88
+2026-01-08 19:09:24.406 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:09:24.406 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1e7aa82b]
+2026-01-08 19:09:24.407 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:09:24.410 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:24.410 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@4b3a45f1
+2026-01-08 19:09:24.410 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:09:24.410 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:24.410 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@4b3a45f1]
+2026-01-08 19:09:24.410 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:09:24.412 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:24.412 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3eeb318f
+2026-01-08 19:09:24.413 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:09:24.413 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:09:24.413 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:09:24.413 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:09:24.415 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:24.415 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@20f12539
+2026-01-08 19:09:24.415 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:09:24.415 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:09:24.416 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:09:24.416 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:09:24.418 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:24.418 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@13cf7d52
+2026-01-08 19:09:24.418 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:09:24.418 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:09:24.419 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:24.420 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5d2a4eed
+2026-01-08 19:09:24.420 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:09:24.420 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:24.420 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:09:24.420 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:09:24.421 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:24.421 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3f0846c6
+2026-01-08 19:09:24.421 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:09:24.422 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:09:24.422 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:09:24.422 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:09:24.422 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:09:24.425 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:24.425 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@7e22550a
+2026-01-08 19:09:24.426 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:09:24.426 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:24.426 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@7e22550a]
+2026-01-08 19:09:24.426 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 19:09:24.426 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 19:09:25.444 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:25.445 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@56c698e3
+2026-01-08 19:09:25.452 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:09:25.452 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:09:25.456 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:09:25.465 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:25.465 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 19:09:25.466 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:09:25.470 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 19:09:25.470 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@3b2c0e88
+2026-01-08 19:09:25.471 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:09:25.471 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1e7aa82b]
+2026-01-08 19:09:25.471 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:09:25.472 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:25.473 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@4b3a45f1
+2026-01-08 19:09:25.473 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:09:25.473 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:25.473 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@4b3a45f1]
+2026-01-08 19:09:25.473 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:09:25.477 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:25.478 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3eeb318f
+2026-01-08 19:09:25.478 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:09:25.478 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:09:25.479 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:09:25.479 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:09:25.480 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:25.480 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@20f12539
+2026-01-08 19:09:25.481 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:09:25.481 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:09:25.481 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:09:25.481 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:09:25.485 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:25.485 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@13cf7d52
+2026-01-08 19:09:25.485 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:09:25.485 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:09:25.486 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:25.487 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5d2a4eed
+2026-01-08 19:09:25.488 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:09:25.488 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:25.488 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:09:25.488 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:09:25.490 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:25.490 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3f0846c6
+2026-01-08 19:09:25.491 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:09:25.491 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:09:25.491 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:09:25.491 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:09:25.491 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:09:25.493 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:25.493 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@7e22550a
+2026-01-08 19:09:25.494 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:09:25.494 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:25.494 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@7e22550a]
+2026-01-08 19:09:25.494 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 19:09:25.494 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 19:09:26.542 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:26.543 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@592e843a
+2026-01-08 19:09:26.547 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:09:26.547 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:09:26.548 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:09:26.556 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:26.556 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 19:09:26.556 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:09:26.556 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 19:09:26.557 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@4204541c
+2026-01-08 19:09:26.557 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:09:26.557 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@60d8c0dc]
+2026-01-08 19:09:26.557 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:09:26.560 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:26.560 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1849db1a
+2026-01-08 19:09:26.561 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:09:26.561 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:26.561 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1849db1a]
+2026-01-08 19:09:26.561 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:09:26.565 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:26.566 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1ca25c47
+2026-01-08 19:09:26.566 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:09:26.566 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:09:26.570 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:09:26.571 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:09:26.574 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:26.575 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@62679465
+2026-01-08 19:09:26.576 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:09:26.576 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:09:26.576 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:09:26.577 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:09:26.578 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:26.578 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5b6813df
+2026-01-08 19:09:26.578 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:09:26.579 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:09:26.580 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:26.580 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2b58f754
+2026-01-08 19:09:26.581 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:09:26.581 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:26.581 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:09:26.581 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:09:26.583 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:26.583 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2552f2cb
+2026-01-08 19:09:26.583 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:09:26.583 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:09:26.583 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:09:26.583 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:09:26.584 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:09:26.586 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:26.586 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2cf23c81
+2026-01-08 19:09:26.587 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:09:26.587 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:26.587 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@2cf23c81]
+2026-01-08 19:09:26.587 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 19:09:26.588 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 19:09:43.715 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:43.718 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@56c698e3
+2026-01-08 19:09:43.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:09:43.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:09:43.725 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:09:43.729 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:43.730 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 19:09:43.730 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:09:43.730 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@1e7aa82b
+2026-01-08 19:09:43.730 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@3b2c0e88
+2026-01-08 19:09:43.730 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:09:43.731 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1e7aa82b]
+2026-01-08 19:09:43.732 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:09:43.735 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:43.736 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@4b3a45f1
+2026-01-08 19:09:43.736 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:09:43.736 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:43.736 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@4b3a45f1]
+2026-01-08 19:09:43.736 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:09:43.739 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:43.739 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3eeb318f
+2026-01-08 19:09:43.740 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:09:43.740 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:09:43.741 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:09:43.741 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:09:43.743 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:43.743 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@20f12539
+2026-01-08 19:09:43.743 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:09:43.743 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:09:43.743 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:09:43.743 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:09:43.745 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:43.745 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@13cf7d52
+2026-01-08 19:09:43.745 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:09:43.745 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:09:43.747 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:43.747 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5d2a4eed
+2026-01-08 19:09:43.748 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:09:43.748 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:43.748 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:09:43.748 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:09:43.751 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:43.751 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@3f0846c6
+2026-01-08 19:09:43.751 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:09:43.751 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:09:43.751 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:09:43.751 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:09:43.751 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:09:43.754 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:43.754 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@7e22550a
+2026-01-08 19:09:43.755 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:09:43.755 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:43.755 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@7e22550a]
+2026-01-08 19:09:43.755 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 19:09:43.755 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 19:09:45.038 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:45.040 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@592e843a
+2026-01-08 19:09:45.043 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:09:45.043 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:09:45.044 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:09:45.049 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:45.049 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 19:09:45.049 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:09:45.049 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: com.nhnacademy.todo.model.Todo@60d8c0dc
+2026-01-08 19:09:45.050 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: com.nhnacademy.todo.model.Todo@4204541c
+2026-01-08 19:09:45.050 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:09:45.050 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[com.nhnacademy.todo.model.Todo@60d8c0dc]
+2026-01-08 19:09:45.050 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:09:45.054 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:45.054 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1849db1a
+2026-01-08 19:09:45.054 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:09:45.054 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:45.054 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[com.nhnacademy.todo.model.Todo@1849db1a]
+2026-01-08 19:09:45.054 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:09:45.056 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:45.057 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@1ca25c47
+2026-01-08 19:09:45.058 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:09:45.058 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:09:45.059 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:09:45.059 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:09:45.060 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:45.061 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@62679465
+2026-01-08 19:09:45.061 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:09:45.061 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:09:45.061 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:09:45.062 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:09:45.063 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:45.063 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@5b6813df
+2026-01-08 19:09:45.063 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:09:45.064 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:09:45.066 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:45.066 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2b58f754
+2026-01-08 19:09:45.066 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:09:45.067 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:45.067 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:09:45.067 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:09:45.068 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:45.069 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2552f2cb
+2026-01-08 19:09:45.069 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:09:45.069 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:09:45.069 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:09:45.070 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:09:45.070 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:09:45.071 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:09:45.071 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: com.nhnacademy.todo.model.Todo@2cf23c81
+2026-01-08 19:09:45.071 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:09:45.072 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:09:45.072 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[com.nhnacademy.todo.model.Todo@2cf23c81]
+2026-01-08 19:09:45.072 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 19:09:45.072 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 19:11:59.223 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:11:59.224 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:11:59.230 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:11:59.231 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:11:59.233 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:11:59.239 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:11:59.240 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:11:59.240 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:11:59.240 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:11:59.240 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}
+2026-01-08 19:11:59.240 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:11:59.240 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}]
+2026-01-08 19:11:59.241 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:11:59.243 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:11:59.243 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:11:59.244 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:11:59.244 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:11:59.245 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 19:11:59.245 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:11:59.251 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:11:59.251 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:11:59.251 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:11:59.251 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:11:59.252 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:11:59.252 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:11:59.253 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:11:59.254 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:11:59.254 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:11:59.254 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:11:59.254 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:11:59.254 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:11:59.255 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:11:59.256 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:11:59.257 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:11:59.259 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:11:59.261 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:11:59.262 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:11:59.263 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:11:59.263 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:11:59.263 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:11:59.263 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:11:59.266 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:11:59.266 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:11:59.267 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:11:59.267 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:11:59.267 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:11:59.268 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:11:59.269 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:11:59.271 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:11:59.272 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:11:59.272 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:11:59.272 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:11:59.272 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 19:11:59.273 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 19:11:59.273 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 19:12:00.695 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:12:00.696 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:12:00.700 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:12:00.700 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:12:00.701 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:12:00.706 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:12:00.706 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:12:00.707 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:12:00.707 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:12:00.707 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}
+2026-01-08 19:12:00.707 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:12:00.707 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}]
+2026-01-08 19:12:00.708 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:12:00.712 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:12:00.713 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:12:00.713 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:12:00.713 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:12:00.714 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 19:12:00.714 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:12:00.716 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:12:00.717 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:12:00.717 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:12:00.718 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:12:00.718 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:12:00.718 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:12:00.719 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:12:00.720 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:12:00.720 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:12:00.720 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:12:00.720 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:12:00.720 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:12:00.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:12:00.723 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:12:00.724 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:12:00.724 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:12:00.725 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:12:00.725 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:12:00.726 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:12:00.726 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:12:00.726 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:12:00.726 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:12:00.728 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:12:00.728 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:12:00.729 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:12:00.729 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:12:00.729 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:12:00.729 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:12:00.730 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:12:00.732 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:12:00.732 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:12:00.732 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:12:00.732 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:12:00.732 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 19:12:00.733 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 19:12:00.733 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 19:14:16.686 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:14:16.687 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:14:16.695 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 시작
+2026-01-08 19:14:16.695 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 과거 날짜: 2026-01-07
+2026-01-08 19:14:16.698 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 완료
+2026-01-08 19:14:16.707 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:14:16.707 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:14:16.707 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 시작
+2026-01-08 19:14:16.708 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 완료
+2026-01-08 19:14:16.710 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:14:16.711 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:14:16.711 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 시작
+2026-01-08 19:14:16.711 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID = 0 예외 발생 확인
+2026-01-08 19:14:16.711 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID < 0 예외 발생 확인
+2026-01-08 19:14:16.712 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 완료
+2026-01-08 19:14:16.714 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:14:16.714 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:14:16.714 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 시작
+2026-01-08 19:14:16.714 [main] DEBUG com.nhnacademy.todo.model.TodoTest - null 제목 예외 발생 확인
+2026-01-08 19:14:16.714 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 빈 문자열 제목 예외 발생 확인
+2026-01-08 19:14:16.714 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 공백 제목 예외 발생 확인
+2026-01-08 19:14:16.715 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 완료
+2026-01-08 19:14:16.716 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:14:16.716 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:14:16.716 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 시작
+2026-01-08 19:14:16.717 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 요청 값 - title: Test Todo updated, desc: Test Description updated, due: 2026-01-09
+2026-01-08 19:14:16.717 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 후 Todo 상태: Todo{id=1, title='Test Todo updated', status=READY, dueDate=2026-01-09, description='Test Description updated'}
+2026-01-08 19:14:16.717 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 완료
+2026-01-08 19:14:18.169 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:14:18.171 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:14:18.177 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 시작
+2026-01-08 19:14:18.177 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 과거 날짜: 2026-01-07
+2026-01-08 19:14:18.178 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 완료
+2026-01-08 19:14:18.183 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:14:18.184 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:14:18.184 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 시작
+2026-01-08 19:14:18.184 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 완료
+2026-01-08 19:14:18.189 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:14:18.189 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:14:18.190 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 시작
+2026-01-08 19:14:18.190 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID = 0 예외 발생 확인
+2026-01-08 19:14:18.190 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID < 0 예외 발생 확인
+2026-01-08 19:14:18.190 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 완료
+2026-01-08 19:14:18.191 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:14:18.192 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:14:18.192 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 시작
+2026-01-08 19:14:18.192 [main] DEBUG com.nhnacademy.todo.model.TodoTest - null 제목 예외 발생 확인
+2026-01-08 19:14:18.193 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 빈 문자열 제목 예외 발생 확인
+2026-01-08 19:14:18.193 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 공백 제목 예외 발생 확인
+2026-01-08 19:14:18.193 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 완료
+2026-01-08 19:14:18.194 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:14:18.195 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:14:18.196 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 시작
+2026-01-08 19:14:18.196 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 요청 값 - title: Test Todo updated, desc: Test Description updated, due: 2026-01-09
+2026-01-08 19:14:18.196 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 후 Todo 상태: Todo{id=1, title='Test Todo updated', status=READY, dueDate=2026-01-09, description='Test Description updated'}
+2026-01-08 19:14:18.196 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 완료
+2026-01-08 19:55:28.525 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:55:28.526 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:28.537 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 시작
+2026-01-08 19:55:28.537 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 과거 날짜: 2026-01-07
+2026-01-08 19:55:28.539 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 완료
+2026-01-08 19:55:28.545 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:55:28.546 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:28.547 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 시작
+2026-01-08 19:55:28.548 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 완료
+2026-01-08 19:55:28.550 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:55:28.550 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:28.550 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 시작
+2026-01-08 19:55:28.551 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID = 0 예외 발생 확인
+2026-01-08 19:55:28.551 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID < 0 예외 발생 확인
+2026-01-08 19:55:28.551 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 완료
+2026-01-08 19:55:28.552 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:55:28.553 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:28.554 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 시작
+2026-01-08 19:55:28.556 [main] DEBUG com.nhnacademy.todo.model.TodoTest - null 제목 예외 발생 확인
+2026-01-08 19:55:28.557 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 빈 문자열 제목 예외 발생 확인
+2026-01-08 19:55:28.557 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 공백 제목 예외 발생 확인
+2026-01-08 19:55:28.557 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 완료
+2026-01-08 19:55:28.559 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:55:28.559 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:28.560 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 시작
+2026-01-08 19:55:28.560 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 요청 값 - title: Test Todo updated, desc: Test Description updated, due: 2026-01-09
+2026-01-08 19:55:28.560 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 후 Todo 상태: Todo{id=1, title='Test Todo updated', status=READY, dueDate=2026-01-09, description='Test Description updated'}
+2026-01-08 19:55:28.560 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 완료
+2026-01-08 19:55:30.402 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:55:30.403 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:30.409 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 시작
+2026-01-08 19:55:30.409 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 과거 날짜: 2026-01-07
+2026-01-08 19:55:30.410 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 완료
+2026-01-08 19:55:30.416 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:55:30.416 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:30.416 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 시작
+2026-01-08 19:55:30.417 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 완료
+2026-01-08 19:55:30.419 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:55:30.419 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:30.419 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 시작
+2026-01-08 19:55:30.419 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID = 0 예외 발생 확인
+2026-01-08 19:55:30.419 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID < 0 예외 발생 확인
+2026-01-08 19:55:30.420 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 완료
+2026-01-08 19:55:30.422 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:55:30.423 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:30.423 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 시작
+2026-01-08 19:55:30.424 [main] DEBUG com.nhnacademy.todo.model.TodoTest - null 제목 예외 발생 확인
+2026-01-08 19:55:30.424 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 빈 문자열 제목 예외 발생 확인
+2026-01-08 19:55:30.424 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 공백 제목 예외 발생 확인
+2026-01-08 19:55:30.424 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 완료
+2026-01-08 19:55:30.425 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:55:30.426 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:30.426 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 시작
+2026-01-08 19:55:30.426 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 요청 값 - title: Test Todo updated, desc: Test Description updated, due: 2026-01-09
+2026-01-08 19:55:30.426 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 후 Todo 상태: Todo{id=1, title='Test Todo updated', status=READY, dueDate=2026-01-09, description='Test Description updated'}
+2026-01-08 19:55:30.427 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 완료
+2026-01-08 19:55:46.647 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:46.650 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:46.657 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:55:46.658 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:55:46.661 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:55:46.668 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:46.669 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:46.669 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:55:46.669 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:46.670 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}
+2026-01-08 19:55:46.670 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:55:46.670 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}]
+2026-01-08 19:55:46.671 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:55:46.673 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:46.673 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:46.673 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:55:46.674 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:55:46.674 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 19:55:46.674 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:55:46.675 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:46.676 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:46.676 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:55:46.676 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:55:46.677 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:55:46.677 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:55:46.679 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:46.679 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:46.679 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:55:46.679 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:55:46.680 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:55:46.680 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:55:46.682 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:46.682 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:46.682 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:55:46.682 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:55:46.684 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:46.685 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:46.685 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:55:46.685 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:55:46.685 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:55:46.685 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:55:46.687 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:46.687 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:46.687 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:55:46.688 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:55:46.688 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:55:46.688 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:55:46.689 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:55:46.691 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:46.691 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:46.691 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:55:46.691 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:55:46.691 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 19:55:46.692 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 19:55:46.692 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 19:55:48.095 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:48.096 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:48.101 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 19:55:48.101 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 19:55:48.102 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 19:55:48.115 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:48.116 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:48.116 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 19:55:48.116 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:48.117 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}
+2026-01-08 19:55:48.117 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 19:55:48.117 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}]
+2026-01-08 19:55:48.119 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 19:55:48.123 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:48.124 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:48.124 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 19:55:48.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:55:48.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 19:55:48.125 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 19:55:48.126 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:48.126 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:48.127 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 19:55:48.127 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 19:55:48.128 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 19:55:48.129 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 19:55:48.130 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:48.130 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:48.131 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 19:55:48.131 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:55:48.131 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 19:55:48.132 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 19:55:48.135 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:48.136 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:48.136 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 19:55:48.136 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 19:55:48.138 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:48.138 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:48.139 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 19:55:48.139 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:55:48.139 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 19:55:48.139 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 19:55:48.141 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:48.142 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:48.142 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 19:55:48.142 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 19:55:48.142 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 19:55:48.143 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 19:55:48.143 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 19:55:48.144 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 19:55:48.145 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:55:48.145 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 19:55:48.145 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 19:55:48.145 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 19:55:48.146 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 19:55:48.146 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 19:56:07.707 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:56:07.708 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:56:07.717 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 시작
+2026-01-08 19:56:07.717 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 과거 날짜: 2026-01-07
+2026-01-08 19:56:07.719 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 완료
+2026-01-08 19:56:07.726 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:56:07.726 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:56:07.726 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 시작
+2026-01-08 19:56:07.727 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 완료
+2026-01-08 19:56:07.729 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:56:07.729 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:56:07.729 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 시작
+2026-01-08 19:56:07.729 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID = 0 예외 발생 확인
+2026-01-08 19:56:07.730 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID < 0 예외 발생 확인
+2026-01-08 19:56:07.730 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 완료
+2026-01-08 19:56:07.731 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:56:07.732 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:56:07.732 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 시작
+2026-01-08 19:56:07.732 [main] DEBUG com.nhnacademy.todo.model.TodoTest - null 제목 예외 발생 확인
+2026-01-08 19:56:07.732 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 빈 문자열 제목 예외 발생 확인
+2026-01-08 19:56:07.732 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 공백 제목 예외 발생 확인
+2026-01-08 19:56:07.733 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 완료
+2026-01-08 19:56:07.734 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:56:07.734 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:56:07.734 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 시작
+2026-01-08 19:56:07.735 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 요청 값 - title: Test Todo updated, desc: Test Description updated, due: 2026-01-09
+2026-01-08 19:56:07.735 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 후 Todo 상태: Todo{id=1, title='Test Todo updated', status=READY, dueDate=2026-01-09, description='Test Description updated'}
+2026-01-08 19:56:07.735 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 완료
+2026-01-08 19:56:09.047 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:56:09.048 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:56:09.053 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 시작
+2026-01-08 19:56:09.053 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 과거 날짜: 2026-01-07
+2026-01-08 19:56:09.054 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 과거 마감일 예외 테스트 완료
+2026-01-08 19:56:09.059 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:56:09.059 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:56:09.059 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 시작
+2026-01-08 19:56:09.059 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 생성자 및 getter 테스트 완료
+2026-01-08 19:56:09.062 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:56:09.062 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:56:09.063 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 시작
+2026-01-08 19:56:09.063 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID = 0 예외 발생 확인
+2026-01-08 19:56:09.064 [main] DEBUG com.nhnacademy.todo.model.TodoTest - ID < 0 예외 발생 확인
+2026-01-08 19:56:09.064 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 ID 예외 테스트 완료
+2026-01-08 19:56:09.066 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:56:09.066 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:56:09.066 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 시작
+2026-01-08 19:56:09.067 [main] DEBUG com.nhnacademy.todo.model.TodoTest - null 제목 예외 발생 확인
+2026-01-08 19:56:09.067 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 빈 문자열 제목 예외 발생 확인
+2026-01-08 19:56:09.067 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 공백 제목 예외 발생 확인
+2026-01-08 19:56:09.068 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 잘못된 제목 예외 테스트 완료
+2026-01-08 19:56:09.070 [main] DEBUG com.nhnacademy.todo.model.TodoTest - TodoTest setUp 시작
+2026-01-08 19:56:09.070 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 테스트용 Todo 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 19:56:09.070 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 시작
+2026-01-08 19:56:09.070 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 요청 값 - title: Test Todo updated, desc: Test Description updated, due: 2026-01-09
+2026-01-08 19:56:09.070 [main] DEBUG com.nhnacademy.todo.model.TodoTest - 업데이트 후 Todo 상태: Todo{id=1, title='Test Todo updated', status=READY, dueDate=2026-01-09, description='Test Description updated'}
+2026-01-08 19:56:09.071 [main] DEBUG com.nhnacademy.todo.model.TodoTest - Todo 업데이트 테스트 완료
+2026-01-08 20:48:13.950 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 20:48:13.953 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 20:48:48.960 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 20:48:48.963 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 20:48:48.970 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 20:48:48.972 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 20:49:20.899 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 20:49:20.901 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 20:49:20.908 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 20:49:20.908 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 20:49:20.909 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 21:01:58.972 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:01:58.975 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:01:58.984 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 21:01:58.985 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 21:01:58.987 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 21:01:58.995 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:01:58.995 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:01:58.995 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 21:01:58.995 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:01:58.995 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}
+2026-01-08 21:01:58.995 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 21:01:58.995 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}]
+2026-01-08 21:01:58.997 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 21:01:58.999 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:01:59.000 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:01:59.000 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 21:01:59.000 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:01:59.000 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 21:01:59.000 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 21:01:59.001 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:01:59.001 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:01:59.002 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 21:01:59.002 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 21:01:59.002 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 21:01:59.002 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 21:01:59.004 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:01:59.004 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:01:59.004 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 21:01:59.004 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 21:01:59.005 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 21:01:59.005 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 21:01:59.050 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:01:59.051 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:01:59.051 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 21:01:59.051 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 21:01:59.053 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:01:59.053 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:01:59.054 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 21:01:59.054 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:01:59.054 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 21:01:59.054 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 21:01:59.057 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:01:59.057 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:01:59.057 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 21:01:59.057 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 21:01:59.058 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 21:01:59.060 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 21:01:59.060 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 21:01:59.061 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:01:59.061 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:01:59.062 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 21:01:59.062 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:01:59.062 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 21:01:59.062 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 21:01:59.062 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 21:02:00.767 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:02:00.768 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:02:00.773 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 21:02:00.773 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 21:02:00.775 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 21:02:00.780 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:02:00.781 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:02:00.782 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 21:02:00.782 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 원본 Todo 저장 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:02:00.782 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트할 Todo 생성: Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}
+2026-01-08 21:02:00.782 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 21:02:00.783 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 업데이트 후 조회 결과: Optional[Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}]
+2026-01-08 21:02:00.783 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 21:02:00.788 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:02:00.788 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:02:00.789 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 21:02:00.789 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:02:00.789 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 21:02:00.789 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 21:02:00.792 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:02:00.792 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:02:00.792 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 21:02:00.792 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 21:02:00.793 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 21:02:00.793 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 21:02:00.794 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:02:00.794 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:02:00.795 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 21:02:00.795 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 21:02:00.796 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 21:02:00.796 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 21:02:00.797 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:02:00.797 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:02:00.797 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 21:02:00.797 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 21:02:00.799 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:02:00.799 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:02:00.799 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 21:02:00.800 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:02:00.800 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 21:02:00.800 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 21:02:00.802 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:02:00.803 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:02:00.803 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 21:02:00.803 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 21:02:00.803 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 21:02:00.804 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 21:02:00.804 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 21:02:00.805 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:02:00.805 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:02:00.806 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 21:02:00.806 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:02:00.806 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 전 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 21:02:00.806 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - 삭제 결과: true
+2026-01-08 21:02:00.806 [main] DEBUG c.n.t.r.impl.MapTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 21:13:54.368 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:54.370 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:54.378 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 21:13:54.379 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 21:13:54.382 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 21:13:54.388 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:54.388 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:54.389 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 21:13:54.389 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 원본 Todo 저장 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:54.389 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 업데이트할 Todo 생성: Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}
+2026-01-08 21:13:54.389 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 21:13:54.390 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 업데이트 후 조회 결과: Optional[Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}]
+2026-01-08 21:13:54.391 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 21:13:54.392 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:54.393 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:54.393 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 21:13:54.394 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:13:54.394 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 21:13:54.394 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 21:13:54.397 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:54.397 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:54.397 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 21:13:54.397 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 21:13:54.398 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 21:13:54.398 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 21:13:54.400 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:54.401 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:54.401 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 21:13:54.401 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 21:13:54.401 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 21:13:54.401 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 21:13:54.403 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:54.404 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:54.404 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 21:13:54.404 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 21:13:54.406 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:54.407 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:54.407 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 21:13:54.407 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:13:54.407 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 21:13:54.407 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 21:13:54.409 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:54.409 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:54.409 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 21:13:54.410 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 21:13:54.410 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 21:13:54.410 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 21:13:54.410 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 21:13:54.412 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:54.412 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:54.412 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 21:13:54.412 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:13:54.412 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 삭제 전 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 21:13:54.413 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 삭제 결과: true
+2026-01-08 21:13:54.413 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
+2026-01-08 21:13:56.203 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:56.204 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:56.209 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 모든 Todo 조회 테스트 시작
+2026-01-08 21:13:56.210 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 조회된 Todo 개수: 1
+2026-01-08 21:13:56.211 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 모든 Todo 조회 테스트 완료
+2026-01-08 21:13:56.217 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:56.217 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:56.217 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - Todo 업데이트 테스트 시작
+2026-01-08 21:13:56.218 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 원본 Todo 저장 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:56.218 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 업데이트할 Todo 생성: Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}
+2026-01-08 21:13:56.218 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 업데이트 결과: true
+2026-01-08 21:13:56.218 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 업데이트 후 조회 결과: Optional[Todo{id=1, title='New Title', status=READY, dueDate=2026-01-09, description='New Description'}]
+2026-01-08 21:13:56.219 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - Todo 업데이트 테스트 완료
+2026-01-08 21:13:56.221 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:56.221 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:56.221 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID로 Todo 조회 테스트 시작
+2026-01-08 21:13:56.222 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:13:56.222 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 21:13:56.222 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID로 Todo 조회 테스트 완료
+2026-01-08 21:13:56.224 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:56.225 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:56.225 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 마감일로 Todo 검색 테스트 시작
+2026-01-08 21:13:56.226 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료: 마감일=2026-01-08
+2026-01-08 21:13:56.226 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 마감일로 찾은 결과 개수: 1
+2026-01-08 21:13:56.226 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 마감일로 Todo 검색 테스트 완료
+2026-01-08 21:13:56.228 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:56.228 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:56.228 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 제목으로 Todo 검색 테스트 시작
+2026-01-08 21:13:56.228 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 21:13:56.228 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 검색 키워드 'Test'로 찾은 결과 개수: 1
+2026-01-08 21:13:56.228 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 제목으로 Todo 검색 테스트 완료
+2026-01-08 21:13:56.231 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:56.231 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:56.232 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - Todo 저장 테스트 시작
+2026-01-08 21:13:56.232 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - Todo 저장 테스트 완료
+2026-01-08 21:13:56.233 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:56.234 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:56.234 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID 존재 여부 확인 테스트 시작
+2026-01-08 21:13:56.234 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:13:56.234 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID 1 존재 여부: true
+2026-01-08 21:13:56.235 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID 존재 여부 확인 테스트 완료
+2026-01-08 21:13:56.237 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:56.238 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:56.239 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 기간 내 Todo 검색 테스트 시작
+2026-01-08 21:13:56.239 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료
+2026-01-08 21:13:56.239 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 검색 기간: 2026-01-08 ~ 2026-01-09
+2026-01-08 21:13:56.239 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 기간 내 검색 결과 개수: 1
+2026-01-08 21:13:56.240 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 기간 내 Todo 검색 테스트 완료
+2026-01-08 21:13:56.241 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 환경 초기화 시작
+2026-01-08 21:13:56.241 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 생성 완료: Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}
+2026-01-08 21:13:56.241 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID로 Todo 삭제 테스트 시작
+2026-01-08 21:13:56.241 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 테스트 데이터 저장 완료: ID=1
+2026-01-08 21:13:56.242 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 삭제 전 조회 결과: Optional[Todo{id=1, title='Test Todo', status=READY, dueDate=2026-01-08, description='Test Description'}]
+2026-01-08 21:13:56.242 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - 삭제 결과: true
+2026-01-08 21:13:56.242 [main] DEBUG c.n.t.r.impl.ListTodoRepositoryTest - ID로 Todo 삭제 테스트 완료
